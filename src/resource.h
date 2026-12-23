@@ -1,0 +1,6 @@
+#ifndef WINDOCK_RESOURCE_H
+#define WINDOCK_RESOURCE_H
+
+#define IDI_APP_ICON 1
+
+#endif /* WINDOCK_RESOURCE_H */

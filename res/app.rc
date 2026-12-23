@@ -1,0 +1,35 @@
+#include <windows.h>
+#include "resource.h"
+#include "version.h"
+
+IDI_APP_ICON ICON "res/icon.ico"
+
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "res/app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION    0,1,0,0
+ PRODUCTVERSION 0,1,0,0
+ FILEFLAGSMASK  0x3fL
+ FILEFLAGS      0x0L
+ FILEOS         0x40004L
+ FILETYPE       0x1L
+ FILESUBTYPE    0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName",      "ToolboxLite"
+            VALUE "FileDescription",  "WinDock - macOS style dock, launcher and desktop organizer"
+            VALUE "FileVersion",      APP_VERSION
+            VALUE "InternalName",     "WinDock"
+            VALUE "OriginalFilename", "WinDock.exe"
+            VALUE "ProductName",      "WinDock"
+            VALUE "ProductVersion",   APP_VERSION
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
